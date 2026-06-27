@@ -1,0 +1,8 @@
+{
+  "name": "helloWorld",
+  "version": "1.0.0",
+  "author": "Jishith-dev",
+  "repo": "https://github.com/Jishith-dev/helloWorld",
+  "description": "Hello world project. zen initial package registry test.",
+  "main": "main.zen"
+}
